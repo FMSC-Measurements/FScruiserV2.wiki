@@ -76,7 +76,7 @@ Figure 14 - A standard Windows File Explorer window will appear showing the cont
 
 Figure 15 - On the mobile device, active cruise files should be stored in internal storage > My Documents > CruiseFiles
 
-     \ > My Documents > CruiseFiles<br /><br />
+     \ > My Documents > CruiseFiles
 
 If you are still having trouble getting WMDC to work using these instructions, please refer to the [Windows 10](https://github.com/FMSC-Measurements/FScruiserV2/blob/master/Documentation/UserGuide/ConnectingToDevice.md#windows-10) section of the [Connecting to Device](https://github.com/FMSC-Measurements/FScruiserV2/blob/master/Documentation/UserGuide/ConnectingToDevice.md) guide. It will have you download and install a patch that may fix the connection issue.
 
