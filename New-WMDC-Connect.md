@@ -2,8 +2,9 @@
 
 ## Disable _Advanced Network Functionality_ on your Windows Mobile device
 
+As we transition from FScruiser V2 (Windows Mobile) to FScruiser V3 (Android) during the next few years, there remains the need for connecting our older field data recorders to our Forest Service PC's using Microsoft's Windows Mobile Device Center (WMDC) to transfer timber cruise and other data files.
 
-This guide uses the Juniper Systems Allegro 2 as the example.
+This guide and its screenshots uses the Juniper Systems Allegro 2 as the example.
 
 ![Figure 1 - Allegro2 Main Screen](https://github.com/FMSC-Measurements/FScruiserV2/blob/master/Documentation/UserGuide/images/Allegro2_main.png)
 
